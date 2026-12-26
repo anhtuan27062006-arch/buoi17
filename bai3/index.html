@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quản lý bài viết</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Quản lý bài viết</h1>
+  <p id="message" role="status" hidden></p>
+
+  <form id="form">
+    <input id="title" placeholder="Tiêu đề">
+    <textarea id="body" rows="4" placeholder="Nội dung"></textarea>
+    <button id="submit" type="submit">Thêm bài viết</button>
+    <button id="cancel" type="button" hidden>Hủy sửa</button>
+  </form>
+
+  <ul id="posts"></ul>
+
+  <nav>
+    <button id="prev" disabled>Trang trước</button>
+    <span id="page-info"></span>
+    <button id="next" disabled>Trang sau</button>
+  </nav>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
